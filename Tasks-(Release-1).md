@@ -14,7 +14,7 @@
 - [ ] Fix server status on Main data sending section of app not showing properly (ex: server is online and shown to be online on server selection page, however server is shown to be offline when on sending data screen)
 
 ## Very Nice to have
-- [ ] Pull down to refresh server status [https://developer.android.com/training/swipe/add-swipe-interface.html](Android devs pull down to refresh)
+- [ ] Pull down to refresh server status [Android devs pull down to refresh](https://developer.android.com/training/swipe/add-swipe-interface.html)
 
 ## After competition for sure 
 - [ ] Sliding animations?
