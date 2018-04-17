@@ -1,10 +1,11 @@
 ## Highest Priority Tasks (in order)
+- [ ] Fix issue where app crashes when server connection is lost and then gained again 
+- [ ] If a server connection is lost, try to reconnect. (Could be related to #1 ^)
 - [ ] You shouldn't be able to go back from the data sending page
 - [ ] Temporary "keep screen on" request
 - [ ] Remove config page
 - [ ] Edit servers on server listing page
 - [ ] Location updates more frequent
-- [ ] If a server connection is lost, try to reconnect. (Does this already happen?)
 
 ## Other things related to ^
 - [ ] Maybe background service so we don't have to keep screen on
