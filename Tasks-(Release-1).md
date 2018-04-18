@@ -1,4 +1,4 @@
-## Highest Priority Tasks (needs to be done before Thursday, preferably earlier)
+## Highest Priority Tasks (needs to be done before Friday)
 - [X] Fix issue where app crashes when server connection is lost and then gained again 
 - [X] If a server connection is lost, try to reconnect. (Could be related to #1 ^)
 - [X] "Keep screen on" request (unless a background service could guarantee that it doesn't stop when the screen turns off)
