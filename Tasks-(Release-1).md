@@ -6,7 +6,7 @@
 - [X] Display some sort of live data view of data & location so that I can see something is happening vs just a blank screen like it currently is
 - [X] You shouldn't be able to go back from the data sending page (if this is too much to ask, at least fix the status being inconsistent when coming back to the data sending section)
 - [X] Edit servers on server listing page
-- [ ] Fix stack overflow error when clicking start button at any time [stacktrace](https://pastebin.com/ABhkdHjy)
+- [ ] Fix stack overflow error when clicking start button at any time ([stacktrace](https://pastebin.com/ABhkdHjy))
 - [ ] Fix server status on Main data sending section of app not showing properly (ex: server is online and shown to be online on server selection page, however server is shown to be offline when on sending data screen)
 - [ ] Add pull to refresh on CollectionActivity for refreshing server status
 - [ ] Location updates more frequent
