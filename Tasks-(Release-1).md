@@ -2,6 +2,7 @@
 - [X] Fix issue where app crashes when server connection is lost and then gained again 
 - [X] If a server connection is lost, try to reconnect. (Could be related to #1 ^)
 - [X] "Keep screen on" request (unless a background service could guarantee that it doesn't stop when the screen turns off)
+- [X] Add marker & error support under socket events 'new-marker' & 'new-error' respectively
 - [X] Remove config page
 - [X] Display some sort of live data view of data & location so that I can see something is happening vs just a blank screen like it currently is
 - [X] You shouldn't be able to go back from the data sending page (if this is too much to ask, at least fix the status being inconsistent when coming back to the data sending section)
