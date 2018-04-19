@@ -12,7 +12,7 @@
 - [ ] Location updates more frequent
 
 ## Other things related to ^
-- [ ] Maybe background service so we don't have to keep screen on (if this works)
+- [ ] Maybe background service so we don't have to keep screen on (look into CPU wakelocks maybe)
 - [X] App data sending state is not consistent if you go back a page (this will be fixed by not allowing users to go back)
 
 ## Very Nice to have
