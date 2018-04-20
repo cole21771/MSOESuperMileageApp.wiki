@@ -15,6 +15,7 @@
 ## Other things related to ^
 - [ ] Maybe background service so we don't have to keep screen on (look into CPU wakelocks maybe)
 - [X] App data sending state is not consistent if you go back a page (this will be fixed by not allowing users to go back)
+- [ ] App crashes when it doesn't have location permissions (can be fixed by having it prompt the user for location permissions when it notices that it doesn't have any)
 
 ## Very Nice to have
 - [X] Pull down to refresh server status ([Android devs pull down to refresh](https://developer.android.com/training/swipe/add-swipe-interface.html))
